@@ -7,6 +7,13 @@
 Repositori ini memuat laporan Tugas 06, proposal UTS, kode eksperimen, hasil,
 grafik, dan model.
 
+## Tugas 10 — Deep Learning MLP
+
+- [Laporan PDF](tugas_10/Tugas_10_Kelompok_02_NOTARIS_PPAT.pdf)
+- [Laporan Word](tugas_10/Tugas_10_Kelompok_02_NOTARIS_PPAT.docx)
+- [Notebook](tugas_10/Kode_Tugas_10_Kelompok_02.ipynb)
+- [README Tugas 10](tugas_10/README_TUGAS_10.md)
+
 ## Proposal UTS
 
 - [Proposal UTS PDF](proposal_uts/PROPOSAL_UTS_ML_KELOMPOK_02_NOTARIS_PPAT.pdf)

@@ -1,5 +1,6 @@
 # Virtual environment dan cache
 .venv/
+.venv_dl/
 __pycache__/
 *.py[cod]
 *.egg-info/
