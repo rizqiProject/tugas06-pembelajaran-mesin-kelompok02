@@ -24,6 +24,16 @@
 4. **FN BRK_0001** (SLA 5 hari, terlambat 5 hari) terlewat karena skor 0,045 tepat di bawah ambang dan SLA tidak dipakai model.
 5. **FP BRK_0145** (PPJB, selesai tepat waktu) ditandai berisiko 0,600 hanya karena indikator PPJB.
 
+## Bukti tambahan
+
+- **Gambar 1.3** agregasi per kelompok fitur: beban kerja 0%.
+- **Tabel daun pohon**: TP 5/16, FN 1/22, FP 3/5 — menjelaskan probabilitas kasar.
+- **Stabilitas LIME**: 4/5, 4/5, 5/5 fitur bertahan pada tiga seed.
+- **Kesepakatan SHAP vs LIME**: Jaccard top-5 rata-rata 0,518 (0,25–0,67).
+- **Rincian error per kategori**: 3/3 PPJB dan 12/17 PKR PT menjadi false positive.
+- **Model card** dan **contoh payload JSON** untuk integrasi Streamlit.
+- **Glosarium fitur** untuk pembaca non-teknis.
+
 ## Lima rekomendasi
 
 1. Ambang khusus per kategori (PPJB 0,25; PKR PT 0,10; lain 0,05).

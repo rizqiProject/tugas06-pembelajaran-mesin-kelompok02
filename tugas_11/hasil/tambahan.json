@@ -1,0 +1,202 @@
+{
+  "grup": {
+    "Kategori akta": 0.0874,
+    "Hari masuk": 0.0853,
+    "Siklus bulan": 0.067,
+    "Beban kerja": 0.0
+  },
+  "leaf": {
+    "TP": {
+      "leaf": 7,
+      "n_node": 16,
+      "positif": 5,
+      "negatif": 11,
+      "prob": 0.3125
+    },
+    "FN": {
+      "leaf": 5,
+      "n_node": 22,
+      "positif": 1,
+      "negatif": 21,
+      "prob": 0.045454545454545456
+    },
+    "FP": {
+      "leaf": 9,
+      "n_node": 5,
+      "positif": 3,
+      "negatif": 2,
+      "prob": 0.6
+    }
+  },
+  "rincian_kategori": [
+    {
+      "kategori": "PKR_PT",
+      "n": 17,
+      "tp": 2,
+      "tn": 2,
+      "fp": 12,
+      "fn": 1
+    },
+    {
+      "kategori": "PPJB",
+      "n": 3,
+      "tp": 0,
+      "tn": 0,
+      "fp": 3,
+      "fn": 0
+    },
+    {
+      "kategori": "Waris_Wasiat",
+      "n": 3,
+      "tp": 0,
+      "tn": 1,
+      "fp": 2,
+      "fn": 0
+    },
+    {
+      "kategori": "Perjanjian_Lain",
+      "n": 2,
+      "tp": 0,
+      "tn": 1,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "kategori": "Pendirian_PT",
+      "n": 1,
+      "tp": 0,
+      "tn": 0,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "kategori": "Kuasa",
+      "n": 2,
+      "tp": 0,
+      "tn": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "kategori": "Lainnya",
+      "n": 2,
+      "tp": 1,
+      "tn": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "kategori": "AJB_Saham",
+      "n": 1,
+      "tp": 1,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "kategori": "Keputusan_Yayasan",
+      "n": 1,
+      "tp": 1,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "kategori": "Pendirian_Lain",
+      "n": 1,
+      "tp": 0,
+      "tn": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "kategori": "Perubahan_CV",
+      "n": 1,
+      "tp": 0,
+      "tn": 1,
+      "fp": 0,
+      "fn": 0
+    }
+  ],
+  "stabilitas_lime": [
+    {
+      "kasus": "TP",
+      "seed_42": [
+        "Akta: AJB Saham",
+        "Akta: PKR PT",
+        "Akta: PPJB",
+        "Hari: Kamis",
+        "Hari: Senin"
+      ],
+      "seed_7": [
+        "Akta: AJB Saham",
+        "Akta: PKR PT",
+        "Akta: PPJB",
+        "Hari: Kamis",
+        "Hari: Senin"
+      ],
+      "seed_2024": [
+        "Akta: AJB Saham",
+        "Akta: PPJB",
+        "Hari: Kamis",
+        "Hari: Senin",
+        "bulan sin"
+      ],
+      "irisan_3_seed": 4
+    },
+    {
+      "kasus": "FN",
+      "seed_42": [
+        "Akta: AJB Saham",
+        "Akta: PKR PT",
+        "Akta: PPJB",
+        "Hari: Kamis",
+        "Hari: Senin"
+      ],
+      "seed_7": [
+        "Akta: AJB Saham",
+        "Akta: PPJB",
+        "Hari: Kamis",
+        "Hari: Senin",
+        "bulan sin"
+      ],
+      "seed_2024": [
+        "Akta: AJB Saham",
+        "Akta: PPJB",
+        "Hari: Kamis",
+        "Hari: Senin",
+        "bulan sin"
+      ],
+      "irisan_3_seed": 4
+    },
+    {
+      "kasus": "FP",
+      "seed_42": [
+        "Akta: AJB Saham",
+        "Akta: PPJB",
+        "Hari: Kamis",
+        "Hari: Senin",
+        "bulan cos"
+      ],
+      "seed_7": [
+        "Akta: AJB Saham",
+        "Akta: PPJB",
+        "Hari: Kamis",
+        "Hari: Senin",
+        "bulan cos"
+      ],
+      "seed_2024": [
+        "Akta: AJB Saham",
+        "Akta: PPJB",
+        "Hari: Kamis",
+        "Hari: Senin",
+        "bulan cos"
+      ],
+      "irisan_3_seed": 5
+    }
+  ],
+  "jaccard_top5_rata": 0.5178571428571428,
+  "jaccard_top5_min": 0.25,
+  "jaccard_top5_max": 0.6666666666666666,
+  "n_sampel_jaccard": 6
+}
