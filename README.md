@@ -7,6 +7,13 @@
 Repositori ini memuat laporan Tugas 06, proposal UTS, kode eksperimen, hasil,
 grafik, dan model.
 
+## Tugas 11 — Explainable AI (SHAP & LIME)
+
+- [Laporan PDF](tugas_11/Tugas_11_Kelompok_02_NOTARIS_PPAT.pdf)
+- [Laporan Word](tugas_11/Tugas_11_Kelompok_02_NOTARIS_PPAT.docx)
+- [Notebook](tugas_11/Kode_Tugas_11_Kelompok_02.ipynb)
+- [README Tugas 11](tugas_11/README_TUGAS_11.md)
+
 ## Tugas 10 — Deep Learning MLP
 
 - [Laporan PDF](tugas_10/Tugas_10_Kelompok_02_NOTARIS_PPAT.pdf)

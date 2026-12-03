@@ -1,0 +1,211 @@
+{
+  "metrik": {
+    "tp": 5,
+    "fn": 2,
+    "fp": 19,
+    "tn": 8,
+    "macro_f1": 0.37750653879686136,
+    "roc_auc": 0.4126984126984127,
+    "pr_auc": 0.1903678126559333,
+    "threshold": 0.05
+  },
+  "top_fitur": [
+    {
+      "rank": 1,
+      "fitur": "Hari: Kamis",
+      "mean_abs_shap": 0.04214105230529238,
+      "arah": "Aktif (nilai 1) menurunkan risiko"
+    },
+    {
+      "rank": 2,
+      "fitur": "Akta: PPJB",
+      "mean_abs_shap": 0.040982459166744145,
+      "arah": "Aktif (nilai 1) menaikkan risiko"
+    },
+    {
+      "rank": 3,
+      "fitur": "bulan sin",
+      "mean_abs_shap": 0.03576138614235374,
+      "arah": "Nilai tinggi menaikkan risiko"
+    },
+    {
+      "rank": 4,
+      "fitur": "Akta: PKR PT",
+      "mean_abs_shap": 0.03146600608484739,
+      "arah": "Aktif (nilai 1) menaikkan risiko"
+    },
+    {
+      "rank": 5,
+      "fitur": "bulan cos",
+      "mean_abs_shap": 0.031250760866566044,
+      "arah": "Nilai tinggi menaikkan risiko"
+    },
+    {
+      "rank": 6,
+      "fitur": "Hari: Jumat",
+      "mean_abs_shap": 0.023544769845591434,
+      "arah": "Aktif (nilai 1) menaikkan risiko"
+    },
+    {
+      "rank": 7,
+      "fitur": "Hari: Senin",
+      "mean_abs_shap": 0.019636590153877573,
+      "arah": "Aktif (nilai 1) menurunkan risiko"
+    },
+    {
+      "rank": 8,
+      "fitur": "Akta: AJB Saham",
+      "mean_abs_shap": 0.014952589621837886,
+      "arah": "Aktif (nilai 1) menurunkan risiko"
+    },
+    {
+      "rank": 9,
+      "fitur": "Hari: Rabu",
+      "mean_abs_shap": 0.0,
+      "arah": "Aktif (nilai 1) menurunkan risiko"
+    },
+    {
+      "rank": 10,
+      "fitur": "Akta: Perjanjian Hutang",
+      "mean_abs_shap": 0.0,
+      "arah": "Nilai tinggi menurunkan risiko"
+    }
+  ],
+  "share_top1": 0.17578136001270894,
+  "grup": {
+    "Kategori akta": 0.0874,
+    "Hari masuk": 0.0853,
+    "Siklus bulan": 0.067,
+    "Beban kerja": 0.0
+  },
+  "kasus": [
+    {
+      "kasus": "TP",
+      "id": "BRK_0167",
+      "prob": 0.3125,
+      "aktual": 1,
+      "pred": 1,
+      "shap_top3": [
+        [
+          "bulan cos",
+          0.07240614270909115
+        ],
+        [
+          "Hari: Senin",
+          0.04421605407818383
+        ],
+        [
+          "Hari: Kamis",
+          0.03560671795063415
+        ]
+      ],
+      "lime_top3": [
+        [
+          "Akta: PPJB <= 0.00",
+          -0.1812722093207623
+        ],
+        [
+          "Akta: AJB Saham <= 0.00",
+          -0.11520101146988357
+        ],
+        [
+          "Hari: Kamis <= 0.00",
+          0.1035809847636378
+        ]
+      ],
+      "fitur": {
+        "sla_hari": 21,
+        "jumlah_penghadap": 1,
+        "kategori_akta": "Keputusan_Yayasan",
+        "tgl_masuk": "2026-09-09",
+        "durasi_hari": 29
+      }
+    },
+    {
+      "kasus": "FN",
+      "id": "BRK_0001",
+      "prob": 0.045454545454545456,
+      "aktual": 1,
+      "pred": 0,
+      "shap_top3": [
+        [
+          "Akta: PKR PT",
+          -0.07880191093250603
+        ],
+        [
+          "bulan cos",
+          -0.07240614270909115
+        ],
+        [
+          "Akta: AJB Saham",
+          -0.04562614969436882
+        ]
+      ],
+      "lime_top3": [
+        [
+          "Akta: PPJB <= 0.00",
+          -0.1947452519111339
+        ],
+        [
+          "bulan sin > 1.02",
+          0.11008554519530156
+        ],
+        [
+          "Hari: Kamis <= 0.00",
+          0.10321542261864473
+        ]
+      ],
+      "fitur": {
+        "sla_hari": 5,
+        "jumlah_penghadap": 1,
+        "kategori_akta": "Kuasa",
+        "tgl_masuk": "2024-04-26",
+        "durasi_hari": 10
+      }
+    },
+    {
+      "kasus": "FP",
+      "id": "BRK_0145",
+      "prob": 0.6,
+      "aktual": 0,
+      "pred": 1,
+      "shap_top3": [
+        [
+          "Akta: PPJB",
+          0.2981994275701168
+        ],
+        [
+          "Akta: PKR PT",
+          0.06721271687011554
+        ],
+        [
+          "Hari: Kamis",
+          0.05819174594974532
+        ]
+      ],
+      "lime_top3": [
+        [
+          "Akta: PPJB > 0.00",
+          0.19377397735356722
+        ],
+        [
+          "Hari: Kamis <= 0.00",
+          0.10378544704002858
+        ],
+        [
+          "Akta: AJB Saham <= 0.00",
+          -0.08833024083453703
+        ]
+      ],
+      "fitur": {
+        "sla_hari": 10,
+        "jumlah_penghadap": 3,
+        "kategori_akta": "PPJB",
+        "tgl_masuk": "2026-06-23",
+        "durasi_hari": 8
+      }
+    }
+  ],
+  "n_test": 34,
+  "base_value": 0.1925925925925926
+}
