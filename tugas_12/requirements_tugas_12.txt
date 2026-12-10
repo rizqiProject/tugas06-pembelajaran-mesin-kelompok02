@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas==3.0.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+torch==2.2.2
+shap==0.54.1
+lime==0.2.0.1
+Pillow>=10.0

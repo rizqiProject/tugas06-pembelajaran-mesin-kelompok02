@@ -7,6 +7,13 @@
 Repositori ini memuat laporan Tugas 06, proposal UTS, kode eksperimen, hasil,
 grafik, dan model.
 
+## Tugas 12 — Komparasi Final, Error Analysis, & Jurnal SINTA
+
+- [Laporan PDF](tugas_12/Tugas_12_Kelompok_02_NOTARIS_PPAT.pdf)
+- [Laporan Word](tugas_12/Tugas_12_Kelompok_02_NOTARIS_PPAT.docx)
+- [Notebook](tugas_12/Kode_Tugas_12_Kelompok_02.ipynb)
+- [README Tugas 12](tugas_12/README_TUGAS_12.md)
+
 ## Tugas 11 — Explainable AI (SHAP & LIME)
 
 - [Laporan PDF](tugas_11/Tugas_11_Kelompok_02_NOTARIS_PPAT.pdf)

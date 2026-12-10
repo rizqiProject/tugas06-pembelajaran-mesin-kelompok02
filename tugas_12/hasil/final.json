@@ -1,0 +1,98 @@
+[
+  {
+    "model": "Logistic Regression (Baseline UTS)",
+    "kategori": "classical",
+    "accuracy": 0.23529411764705882,
+    "macro_f1": 0.2107142857142857,
+    "precision": 0.21212121212121213,
+    "recall": 1.0,
+    "roc_auc": 0.42857142857142855,
+    "pr_auc": 0.19903268999907656,
+    "latency_ms": 0.41868000153044704,
+    "latency_e2e_ms": 24.227011499533546
+  },
+  {
+    "model": "Decision Tree default (Baseline UTS)",
+    "kategori": "classical",
+    "accuracy": 0.6176470588235294,
+    "macro_f1": 0.4440251572327044,
+    "precision": 0.125,
+    "recall": 0.14285714285714285,
+    "roc_auc": 0.44179894179894175,
+    "pr_auc": 0.19432773109243698,
+    "latency_ms": 0.20065600074303802,
+    "latency_e2e_ms": 24.511371000699
+  },
+  {
+    "model": "Decision Tree tuned (Best Classical UTS)",
+    "kategori": "best",
+    "accuracy": 0.38235294117647056,
+    "macro_f1": 0.37750653879686136,
+    "precision": 0.20833333333333334,
+    "recall": 0.7142857142857143,
+    "roc_auc": 0.4126984126984127,
+    "pr_auc": 0.1903678126559333,
+    "latency_ms": 0.30517550112563185,
+    "latency_e2e_ms": 15.861934500208008
+  },
+  {
+    "model": "Random Forest (Ensemble)",
+    "kategori": "ensemble",
+    "accuracy": 0.23529411764705882,
+    "macro_f1": 0.2326388888888889,
+    "precision": 0.1724137931034483,
+    "recall": 0.7142857142857143,
+    "roc_auc": 0.3915343915343915,
+    "pr_auc": 0.19916800053354675,
+    "latency_ms": 34.05456050131761,
+    "latency_e2e_ms": 58.04088899822091
+  },
+  {
+    "model": "Gradient Boosting (Ensemble)",
+    "kategori": "ensemble",
+    "accuracy": 0.35294117647058826,
+    "macro_f1": 0.343859649122807,
+    "precision": 0.17391304347826086,
+    "recall": 0.5714285714285714,
+    "roc_auc": 0.3386243386243386,
+    "pr_auc": 0.17031214882377826,
+    "latency_ms": 0.47045649989740923,
+    "latency_e2e_ms": 15.004640001279768
+  },
+  {
+    "model": "Histogram Gradient Boosting (Ensemble)",
+    "kategori": "ensemble",
+    "accuracy": 0.4117647058823529,
+    "macro_f1": 0.4117647058823529,
+    "precision": 0.25925925925925924,
+    "recall": 1.0,
+    "roc_auc": 0.5291005291005291,
+    "pr_auc": 0.23348106919535488,
+    "latency_ms": 1.9376575000933371,
+    "latency_e2e_ms": 19.18167950134375
+  },
+  {
+    "model": "MLP Baseline (Deep Learning T10)",
+    "kategori": "deep_learning",
+    "accuracy": 0.27647058823529413,
+    "macro_f1": 0.2535725937793894,
+    "precision": 0.18720224557952753,
+    "recall": 0.8,
+    "roc_auc": 0.4253968253968254,
+    "pr_auc": 0.237824521038624,
+    "latency_ms": 0.10395700155640952,
+    "latency_e2e_ms": 15.40675099931832
+  },
+  {
+    "model": "MLP Regularized (Deep Learning T10)",
+    "kategori": "deep_learning",
+    "accuracy": 0.3941176470588235,
+    "macro_f1": 0.33851942003722757,
+    "precision": 0.24893404634581104,
+    "recall": 0.6571428571428571,
+    "roc_auc": 0.42645502645502653,
+    "pr_auc": 0.24463789983029405,
+    "latency_ms": 0.19238350068917498,
+    "latency_e2e_ms": 18.351706001340062
+  }
+]
