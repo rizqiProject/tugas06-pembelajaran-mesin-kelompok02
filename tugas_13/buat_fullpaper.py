@@ -155,7 +155,7 @@ P('¹Program Studi Informatika, Fakultas Teknologi Informasi, Universitas Nusa '
   align=WD_ALIGN_PARAGRAPH.CENTER, indent=0, after=1)
 P('²Dosen Pengampu, Universitas Nusa Mandiri, Jakarta, Indonesia', size=9,
   align=WD_ALIGN_PARAGRAPH.CENTER, indent=0, after=1)
-P('Korespondensi: muhammadrizqi868@gmail.com', size=9,
+P('Korespondensi: 12250158@nusamandiri.ac.id', size=9,
   align=WD_ALIGN_PARAGRAPH.CENTER, indent=0, after=8)
 
 RICH([('Abstract—', True, False),

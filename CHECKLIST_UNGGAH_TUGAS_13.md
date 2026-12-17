@@ -36,5 +36,5 @@ Salinan siap unggah: `/Users/admin/Desktop/UPLOAD_TUGAS_13/`
 
 ## Catatan
 
-- Email korespondensi: muhammadrizqi868@gmail.com (sudah diperbarui).
+- Email korespondensi: 12250158@nusamandiri.ac.id (sudah diperbarui).
 - Template jurnal JUTEI dan JTI tersedia di `tugas_12/jurnal/` dan di dalam ZIP.
