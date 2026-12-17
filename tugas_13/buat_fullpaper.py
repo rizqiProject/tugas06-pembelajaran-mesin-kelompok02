@@ -660,10 +660,9 @@ for x in _r:
 TABLE(baris, lebar=[2.8, 0.7, 0.7, 0.7, 0.7, 0.7], font=6.2,
       tengah=(1, 2, 3, 4, 5),
       caption='TABEL XI. RINCIAN PREDIKSI PER KATEGORI AKTA PADA DATA UJI')
-IMG(PROYEK / 'eksperimen_tugas_06' / 'hasil' / 'grafik' /
-    '01_confusion_matrix_tuned.png',
+IMG(G / 'fig_cm.png',
     'Gambar 10. Confusion matrix Decision Tree tuned pada ambang 0,05.', 7.4)
-IMG(PROYEK / 'eksperimen_tugas_06' / 'hasil' / 'grafik' / '02_roc_pr.png',
+IMG(G / 'fig_roc_pr.png',
     'Gambar 11. Kurva ROC dan precision-recall Decision Tree tuned pada data '
     'uji.', 7.8)
 P('Gambar 11 menegaskan bahwa ROC-AUC 0,413 dan PR-AUC 0,190 berada di bawah '
