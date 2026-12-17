@@ -24,7 +24,7 @@ Notaris & PPAT Aries Buwana
 - Abstrak Inggris 213 kata + Intisari 212 kata
 - I. Pendahuluan, II. Metode, III. Hasil dan Pembahasan, IV. Kesimpulan
 - 11 tabel, 13 gambar 300 DPI, 20 referensi (17 terbit 2021–2026; 18 jurnal)
-- Dashboard komparasi (metrik + kurva biaya + radar), kurva kalibrasi, forest plot bootstrap, SHAP dashboard
+- Dashboard komparasi (metrik + kurva biaya + radar), kurva kalibrasi, forest plot bootstrap, grafik SHAP (mean, grup, beeswarm)
 - Ucapan terima kasih, konflik kepentingan, pendanaan, deklarasi AI, kontribusi penulis
 
 ## Angka kunci
