@@ -7,6 +7,13 @@
 Repositori ini memuat laporan Tugas 06, proposal UTS, kode eksperimen, hasil,
 grafik, dan model.
 
+## Tugas 13 — Full Paper OJS JUTEI
+
+- [Full Paper PDF](tugas_13/Tugas_13_FullPaper_ML_Kelompok_02_NOTARIS_PPAT.pdf)
+- [Full Paper Word](tugas_13/Tugas_13_FullPaper_ML_Kelompok_02_NOTARIS_PPAT.docx)
+- [Notebook](tugas_13/Kode_Final_Tugas_13_Kelompok_02.ipynb)
+- [README Tugas 13](tugas_13/README_TUGAS_13.md)
+
 ## Tugas 12 — Komparasi Final, Error Analysis, & Jurnal SINTA
 
 - [Laporan PDF](tugas_12/Tugas_12_Kelompok_02_NOTARIS_PPAT.pdf)
