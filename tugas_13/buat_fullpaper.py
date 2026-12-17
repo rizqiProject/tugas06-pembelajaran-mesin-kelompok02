@@ -155,7 +155,7 @@ P('¹Program Studi Informatika, Fakultas Teknologi Informasi, Universitas Nusa '
   align=WD_ALIGN_PARAGRAPH.CENTER, indent=0, after=1)
 P('²Dosen Pengampu, Universitas Nusa Mandiri, Jakarta, Indonesia', size=9,
   align=WD_ALIGN_PARAGRAPH.CENTER, indent=0, after=1)
-P('Korespondensi: muhammad.rizqi@nusamandiri.ac.id', size=9,
+P('Korespondensi: muhammadrizqi868@gmail.com', size=9,
   align=WD_ALIGN_PARAGRAPH.CENTER, indent=0, after=8)
 
 RICH([('Abstract—', True, False),
@@ -495,8 +495,9 @@ P('Tabel V memperlihatkan variasi antar-seed yang besar: macro F1 berkisar '
   'satu kali pelatihan tidak cukup untuk menyimpulkan performa MLP pada 21 '
   'contoh positif. Sebaliknya, Decision Tree deterministik pada seed yang '
   'sama sehingga lebih mudah diaudit dan direplikasi.')
-IMG(G / 'fig2_komparasi.png',
-    'Gambar 2. Perbandingan Macro F1, ROC-AUC, dan PR-AUC delapan model.', 7.8)
+IMG(G / 'fig2_dashboard.png',
+    'Gambar 2. Dashboard komparasi: (a) metrik delapan model, (b) kurva biaya '
+    'kesalahan pada rasio FN:FP 10:1, (c) profil empat model.', 8.0)
 
 P('Tabel VI memperlihatkan sensitivitas ambang pada Decision Tree tuned. Pada '
   'ambang 0,50 tidak ada alarm sehingga recall nol. Penurunan ambang ke 0,19 '
@@ -672,6 +673,15 @@ P('Gambar 11 menegaskan bahwa ROC-AUC 0,413 dan PR-AUC 0,190 berada di bawah '
   'rendah. Kombinasi ini menjelaskan mengapa ROC-AUC rendah tidak otomatis '
   'berarti model tidak berguna untuk penyaringan awal, asalkan ambang dan '
   'biaya kesalahan dinyatakan eksplisit.')
+IMG(G / 'fig_calibration.png',
+    'Gambar 12. Kurva kalibrasi probabilitas DT tuned, MLP Regularized, dan '
+    'HGB pada data uji.', 7.6)
+P('Gambar 12 menunjukkan probabilitas ketiga model belum terkalibrasi sempurna, '
+  'terutama karena hanya tersedia empat bin kuantil pada 34 berkas. MLP '
+  'cenderung memberi probabilitas lebih tinggi daripada proporsi aktual, '
+  'sedangkan Decision Tree menghasilkan nilai diskret per daun. Kurva ini '
+  'memperkuat alasan memakai ambang operasional dan bukan probabilitas mentah '
+  'sebagai dasar keputusan.')
 
 SUB('G. Pembahasan Kritis dan Implikasi')
 P('Hasil ini memperkuat temuan Shwartz-Ziv dan Armon [5] serta survei [6], '
@@ -734,22 +744,15 @@ P('Akhirnya, penelitian ini menunjukkan nilai metodologis dari melaporkan '
 
 SUB('H. Uji Ketahanan (Bootstrap)')
 P('Untuk menggambarkan ketidakpastian pada 34 berkas uji, interval '
-  'kepercayaan bootstrap dihitung dengan resampling 2.000 kali. Tabel XII '
+  'kepercayaan bootstrap dihitung dengan resampling 2.000 kali. Gambar 13 '
   'menunjukkan rentang yang lebar: F1 0,187–0,452 dan recall 0,429–1,000. '
   'Lebar interval ini konsekuensi langsung dari ukuran sampel dan jumlah '
   'positif yang kecil, sehingga angka titik tidak boleh dibaca sebagai '
   'presisi berlebihan. Meskipun demikian, arah temuan utama—rendahnya '
   'precision dan dominasi kalender—tetap konsisten pada seluruh resampel.')
-TABLE([
-    ['Metrik', 'Rata-rata', 'Batas bawah', 'Batas atas'],
-    ['Macro F1', '0,323', '0,188', '0,452'],
-    ['Recall', '0,718', '0,429', '1,000'],
-    ['Precision', '0,209', '0,120', '0,300'],
-    ['F2', '0,481', '0,283', '0,660'],
-    ['PR-AUC', '0,212', '0,156', '0,325'],
-    ['ROC-AUC', '0,414', '0,217', '0,624'],
-], lebar=[2.0, 1.3, 1.4, 1.3], font=6.6, tengah=(1, 2, 3),
-   caption='TABEL XII. INTERVAL KEPERCAYAAN BOOTSTRAP (95%) PADA DATA UJI')
+IMG(G / 'fig_forest.png',
+    'Gambar 13. Interval kepercayaan bootstrap 95% untuk metrik utama pada '
+    'data uji.', 7.6)
 
 SUB('I. Keterbatasan')
 P('Pertama, data uji hanya 34 berkas dengan 7 positif; satu perubahan '
@@ -816,6 +819,13 @@ P('Konseptualisasi: MRS, DNC. Metodologi: MRS, DH. Perangkat lunak dan '
   'analisis formal: MRS, DH. Kurasi data: DNC. Penulisan draf: MRS, DNC. '
   'Penelaahan dan penyuntingan: DH, IS. Supervisi: IS. Semua penulis '
   'memeriksa dan menyetujui versi final.')
+
+H('KETERSEDIAAN DATA DAN KODE')
+P('Data mentah tidak dapat dipublikasikan karena merupakan rekapitulasi '
+  'internal kantor mitra. Kode eksperimen, konfigurasi, dan hasil agregat '
+  'tersedia pada repositori kelompok di GitHub dan disertakan dalam paket '
+  'kode final. Peneliti lain dapat mereplikasi pipeline menggunakan data '
+  'sendiri dengan mengganti berkas masukan pada folder data.')
 
 H('DAFTAR PUSTAKA')
 refs = [

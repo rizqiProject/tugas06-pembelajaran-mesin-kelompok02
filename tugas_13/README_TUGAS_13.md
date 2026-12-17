@@ -23,7 +23,8 @@ Notaris & PPAT Aries Buwana
 - Judul Indonesia + Inggris, 4 penulis (termasuk Dr. Irwansyah Saputra, M.Kom.)
 - Abstrak Inggris 213 kata + Intisari 212 kata
 - I. Pendahuluan, II. Metode, III. Hasil dan Pembahasan, IV. Kesimpulan
-- 12 tabel, 11 gambar, 20 referensi (17 terbit 2021–2026; 18 jurnal)
+- 11 tabel, 13 gambar 300 DPI, 20 referensi (17 terbit 2021–2026; 18 jurnal)
+- Dashboard komparasi (metrik + kurva biaya + radar), kurva kalibrasi, forest plot bootstrap, SHAP dashboard
 - Ucapan terima kasih, konflik kepentingan, pendanaan, deklarasi AI, kontribusi penulis
 
 ## Angka kunci

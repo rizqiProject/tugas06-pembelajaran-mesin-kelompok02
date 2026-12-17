@@ -21,7 +21,7 @@ Salinan siap unggah: `/Users/admin/Desktop/UPLOAD_TUGAS_13/`
 - [x] IMRaD lengkap + ucapan terima kasih + deklarasi wajib JUTEI.
 - [x] Gap literatur 5 paper SOTA 2021–2026.
 - [x] Diagram pipeline dan checklist anti-leakage.
-- [x] 12 tabel + 11 gambar 300 DPI.
+- [x] 11 tabel + 13 gambar 300 DPI (dashboard, kalibrasi, forest plot, SHAP).
 - [x] Error analysis 5 kasus dengan SHAP/LIME.
 - [x] 20 referensi: 17 terbit 2021–2026 (85%), 18 jurnal (90%).
 - [x] PDF + DOCX + ZIP kode lengkap.
@@ -36,6 +36,5 @@ Salinan siap unggah: `/Users/admin/Desktop/UPLOAD_TUGAS_13/`
 
 ## Catatan
 
-- Email korespondensi pada paper memakai format institusi; ganti dengan email
-  aktif penulis sebelum submit OJS bila diperlukan.
+- Email korespondensi: muhammadrizqi868@gmail.com (sudah diperbarui).
 - Template jurnal JUTEI dan JTI tersedia di `tugas_12/jurnal/` dan di dalam ZIP.
