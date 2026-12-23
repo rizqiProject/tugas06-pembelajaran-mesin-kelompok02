@@ -131,9 +131,16 @@ for p in doc.paragraphs:
         pic3 = doc.add_paragraph()
         pic3.alignment = WD_ALIGN_PARAGRAPH.CENTER
         pic3.add_run().add_picture(str(BASE / 'ss_complete.png'), width=Cm(14.0))
-        # placeholder email
-        box(p, 'TEMPEL SCREENSHOT EMAIL KONFIRMASI JTI DI SINI\n'
-               '(email dari JTI untuk submission #642)', height_cm=5.0)
+        # email confirmation screenshot
+        cap4 = doc.add_paragraph()
+        r4 = cap4.add_run('Email konfirmasi JTI untuk submission #642:')
+        r4.font.name = 'Times New Roman'
+        r4.font.size = Pt(10)
+        r4.bold = True
+        pic4 = doc.add_paragraph()
+        pic4.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        pic4.add_run().add_picture(str(BASE / 'ss_email.png'), width=Cm(14.0))
+        p._p.getparent().remove(p._p)
         break
 
 doc.core_properties.title = 'Lembar Verifikasi Akhir UAS - Kelompok 02'
