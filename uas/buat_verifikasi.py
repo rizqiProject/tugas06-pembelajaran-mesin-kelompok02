@@ -42,10 +42,9 @@ values = [
     '1. Muhammad Rizqi Saputra (12250158)\n2. Dian Nur Cahya (12250162)\n'
     '3. Dicky Handia (12250161)\n4. Dr. Irwansyah Saputra, M.Kom. (Dosen Pembimbing)',
     JUDUL,
-    'JUTEI — Jurnal Terapan Teknologi Informasi, Universitas Kristen Duta '
-    'Wacana — SINTA 4',
-    'https://jutei.ukdw.ac.id | ID Submission: #________ | Tanggal submit: '
-    '24 Desember 2026',
+    'JTI — Jurnal Teknologi Informasi, Universitas Teuku Umar — SINTA 4',
+    'https://journal.utu.ac.id/index.php/jti | ID Submission: #642 | Tanggal '
+    'submit: 24 Desember 2026',
     'Gratis — Rp 0 (tanpa APC)',
     '7,16% kemiripan maksimum (uji pra-submit, ambang 20%)',
     REPO,
@@ -110,7 +109,7 @@ for p in doc.paragraphs:
         pic2.add_run().add_picture(str(BASE / 'plag_chart.png'), width=Cm(13.5))
         # placeholder email
         box(p, 'TEMPEL SCREENSHOT EMAIL KONFIRMASI OJS & DASHBOARD DI SINI\n'
-               '(setelah submit di https://jutei.ukdw.ac.id)', height_cm=5.0)
+               '(setelah submit di https://journal.utu.ac.id/index.php/jti)', height_cm=5.0)
         break
 
 doc.core_properties.title = 'Lembar Verifikasi Akhir UAS - Kelompok 02'

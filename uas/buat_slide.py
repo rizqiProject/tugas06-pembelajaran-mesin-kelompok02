@@ -134,7 +134,7 @@ text(s, 0.8, 4.75, 11.8, 1.2,
      'Dr. Irwansyah Saputra, M.Kom. — Universitas Nusa Mandiri',
      size=15, color=WHITE)
 rect(s, 0.8, 6.35, 3.6, 0.5, TEAL)
-text(s, 0.95, 6.43, 3.4, 0.35, 'Target: JUTEI — SINTA 4', size=12, bold=True, color=WHITE)
+text(s, 0.95, 6.43, 3.4, 0.35, 'Target: JTI — SINTA 4', size=12, bold=True, color=WHITE)
 text(s, 4.65, 6.43, 7.5, 0.35, 'Tenggat UAS: 24 Desember 2026', size=12, color=RGBColor(0xCF, 0xE3, 0xEC))
 
 # ------------------------------------------------------------------ 2
@@ -293,7 +293,7 @@ header(s, 'Status submit OJS & repositori', 'Penutup', 10)
 rect(s, 0.6, 1.7, 6.0, 2.1, LIGHT, line=RGBColor(0xDD, 0xE3, 0xE8))
 text(s, 0.85, 1.82, 5.5, 0.35, 'JURNAL TARGET', size=11, bold=True, color=ORANGE)
 text(s, 0.85, 2.2, 5.5, 1.4,
-     'JUTEI — Jurnal Terapan Teknologi Informasi\nSINTA 4 • Universitas Kristen Duta Wacana\nhttps://jutei.ukdw.ac.id\nBiaya: Rp 0 (tanpa APC)',
+     'JTI — Jurnal Teknologi Informasi\nSINTA 4 • Universitas Teuku Umar\nhttps://journal.utu.ac.id/index.php/jti\nBiaya: Rp 0 (tanpa APC)',
      size=12.5, color=DARK)
 rect(s, 6.85, 1.7, 5.9, 2.1, LIGHT, line=RGBColor(0xDD, 0xE3, 0xE8))
 text(s, 7.1, 1.82, 5.4, 0.35, 'REPOSITORI PUBLIK', size=11, bold=True, color=ORANGE)
