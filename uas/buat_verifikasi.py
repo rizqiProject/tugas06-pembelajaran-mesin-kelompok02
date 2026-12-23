@@ -80,10 +80,25 @@ def box(par, text, height_cm=5.5):
 
 
 # P2: placeholder screenshot dashboard OJS
+def pic_before(p, path, caption, width=14.5):
+    c = p.insert_paragraph_before()
+    c.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    r = c.add_run(caption)
+    r.font.name = 'Times New Roman'
+    r.font.size = Pt(9)
+    r.italic = True
+    q = p.insert_paragraph_before()
+    q.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    q.add_run().add_picture(str(path), width=Cm(width))
+
+
 for p in doc.paragraphs:
     if p.text.strip().startswith('[Tempelkan screenshot jernih Dashboard OJS'):
-        box(p, 'TEMPEL SCREENSHOT DASHBOARD ACTIVE SUBMISSION OJS DI SINI\n'
-               '(ID Submission, judul, status, dan tanggal submit harus terlihat)')
+        pic_before(p, BASE / 'ss_dashboard.png',
+                   'Dashboard Active submissions JTI — ID 642, judul, tahap Submission.')
+        pic_before(p, BASE / 'ss_detail.png',
+                   'Detail submission #642 — berkas naskah dan tanggal unggah 23 Des 2026.')
+        p._p.getparent().remove(p._p)
         break
 
 # P4: GitHub screenshot + plagiarism chart + placeholder email OJS
@@ -107,9 +122,18 @@ for p in doc.paragraphs:
         pic2 = doc.add_paragraph()
         pic2.alignment = WD_ALIGN_PARAGRAPH.CENTER
         pic2.add_run().add_picture(str(BASE / 'plag_chart.png'), width=Cm(13.5))
+        # submission complete
+        cap3 = doc.add_paragraph()
+        r3 = cap3.add_run('Halaman Submission complete JTI (ID 642):')
+        r3.font.name = 'Times New Roman'
+        r3.font.size = Pt(10)
+        r3.bold = True
+        pic3 = doc.add_paragraph()
+        pic3.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        pic3.add_run().add_picture(str(BASE / 'ss_complete.png'), width=Cm(14.0))
         # placeholder email
-        box(p, 'TEMPEL SCREENSHOT EMAIL KONFIRMASI OJS & DASHBOARD DI SINI\n'
-               '(setelah submit di https://journal.utu.ac.id/index.php/jti)', height_cm=5.0)
+        box(p, 'TEMPEL SCREENSHOT EMAIL KONFIRMASI JTI DI SINI\n'
+               '(email dari JTI untuk submission #642)', height_cm=5.0)
         break
 
 doc.core_properties.title = 'Lembar Verifikasi Akhir UAS - Kelompok 02'
