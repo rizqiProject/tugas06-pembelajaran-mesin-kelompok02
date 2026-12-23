@@ -7,6 +7,11 @@
 Repositori ini memuat laporan Tugas 06, proposal UTS, kode eksperimen, hasil,
 grafik, dan model.
 
+## UAS — Berkas Final (Minggu 14)
+
+- Folder `uas/`: slide PPTX/PDF, laporan uji kemiripan, lembar verifikasi OJS/GitHub
+- Folder upload: `Desktop/UAS_ML_Kelompok_02_NOTARIS_PPAT/`
+
 ## Tugas 13 — Full Paper OJS JUTEI
 
 - [Full Paper PDF](tugas_13/Tugas_13_FullPaper_ML_Kelompok_02_NOTARIS_PPAT.pdf)
