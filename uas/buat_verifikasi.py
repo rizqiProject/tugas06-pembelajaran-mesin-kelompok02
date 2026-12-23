@@ -46,7 +46,7 @@ values = [
     'https://journal.utu.ac.id/index.php/jti | ID Submission: #642 | Tanggal '
     'submit: 24 Desember 2026',
     'Gratis — Rp 0 (tanpa APC)',
-    '7,16% kemiripan maksimum (uji pra-submit, ambang 20%)',
+    '13% kemiripan (Grammarly, 24 Des 2026; ambang 20%)',
     REPO,
     'Perapian menyeluruh: 20 referensi dengan DOI lengkap dan BibTeX, seluruh '
     'gambar 300 DPI (termasuk confusion matrix dan ROC/PR), penambahan kurva '
@@ -115,13 +115,13 @@ for p in doc.paragraphs:
         pic.add_run().add_picture(str(BASE / 'github_repo.png'), width=Cm(14.5))
         # plagiarism
         cap2 = doc.add_paragraph()
-        r2 = cap2.add_run('Ringkasan uji kemiripan pra-submit (ambang 20%):')
+        r2 = cap2.add_run('Hasil plagiarism checker Grammarly: 13% (≤20%) — 24 Des 2026:')
         r2.font.name = 'Times New Roman'
         r2.font.size = Pt(10)
         r2.bold = True
         pic2 = doc.add_paragraph()
         pic2.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        pic2.add_run().add_picture(str(BASE / 'plag_chart.png'), width=Cm(13.5))
+        pic2.add_run().add_picture(str(BASE / 'ss_grammarly.png'), width=Cm(14.0))
         # submission complete
         cap3 = doc.add_paragraph()
         r3 = cap3.add_run('Halaman Submission complete JTI (ID 642):')
